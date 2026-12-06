@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# IDE files
+.idea/
+
+# Firebase config (each developer uses their own)
+google-services.json

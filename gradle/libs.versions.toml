@@ -13,7 +13,6 @@ lifecycleLivedataKtx = "2.6.1"
 lifecycleViewmodelKtx = "2.6.1"
 activity = "1.8.0"
 core = "3.5.2"
-zxingAndroidEmbedded = "4.3.0' // <-- ADD THIS LINE"
 zxingAndroidEmbeddedVersion = "4.3.0"
 
 [libraries]
@@ -30,7 +29,6 @@ lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-lived
 lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtx" }
 activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
 core = { group = "com.google.zxing", name = "core", version.ref = "core" }
-zxing-android-embedded = { group = "'com.journeyapps", name = "zxing-android-embedded", version.ref = "zxingAndroidEmbedded" }
 journeyapps-zxing-android-embedded = { group = "com.journeyapps", name = "zxing-android-embedded", version.ref = "zxingAndroidEmbeddedVersion" }
 
 [plugins]
