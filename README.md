@@ -37,7 +37,13 @@ UI (Activities, ViewModels)  ──►  Repositories  ──►  Room (local SQL
 
 Java · Android SDK (min 31 / target 36) · Room · LiveData / ViewModel · Navigation · Firebase Auth · Cloud Firestore · CameraX · ML Kit Barcode Scanning · ZXing · Gradle
 
-<!-- TODO (Eden): add a "## 👤 My role" section here listing what you personally built. -->
+## 👤 My role (Eden Lakew)
+
+- **Client registration flow:** built the intake screen (`ClientRegisterActivity`, `activity_client_register.xml`), including form handling and input validation for household, eligibility and dietary details.
+- **Data models:** designed `Client` and `HouseholdMember`, the core models the rest of the app's storage and sync layers build on.
+- **Login and branding:** redesigned the login screen and app naming and colors.
+
+See [my commit](https://github.com/Eden-lakew/Client-Registration-application/commit/5f47521) (~950 lines across 11 files). The team's sprint history was squashed into one commit when the project moved from GitLab, so `main` doesn't show individual authorship.
 
 ## 🚀 Running it
 
